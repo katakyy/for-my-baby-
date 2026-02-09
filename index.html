@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise | For Your Eyes Only 🍑</title>
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --accent: #ff2e63;
+            --text: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Georgia', serif;
+            background-color: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        section {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+            position: relative;
+            overflow: hidden; /* Keeps emojis inside */
+        }
+
+        /* Backgrounds */
+        .grad-sweet { background: radial-gradient(circle, #1a1a1a 0%, #000 100%); }
+        .grad-spicy { background: radial-gradient(circle, #2b0000 0%, #000 100%); }
+        .grad-intense { background: radial-gradient(circle, #4a0000 0%, #000 100%); }
+
+        .content {
+            max-width: 800px;
+            z-index: 5;
+            position: relative;
+        }
+
+        h1 { 
+            font-size: 3rem; 
+            color: var(--accent); 
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        p { 
+            font-size: 1.4rem; 
+            line-height: 1.6; 
+            font-style: italic;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 40px;
+            background: var(--accent);
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover { 
+            transform: scale(1.05);
+            box-shadow: 0 0 20px var(--accent);
+        }
+
+        /* Emoji Background Styling */
+        .emoji {
+            position: absolute;
+            font-size: 3rem;
+            opacity: 0.2;
+            z-index: 1;
+            user-select: none;
+        }
+
+        /* Final Page Animation */
+        .pulse-text {
+            font-size: 2.2rem;
+            color: #ff2e63;
+            text-transform: uppercase;
+            margin: 40px 0;
+            text-shadow: 0 0 15px rgba(255, 46, 99, 0.6);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.8; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <section id="page1" class="grad-sweet">
+        <div class="content">
+            <h1>Happy Birthday, Baby</h1>
+            <p>I wanted to give you something special this year. Something just for us.</p>
+            <a href="#page2" class="btn">Click to Open</a>
+        </div>
+    </section>
+
+    <section id="page2" class="grad-sweet">
+        <div class="content">
+            <h1>The Sweet Stuff</h1>
+            <p>You’re my favorite person in the world. I love your smile, your heart, and everything you do... but let's talk about what I want to do to YOU.</p>
+            <a href="#page3" class="btn">See the spicy side</a>
+        </div>
+    </section>
+
+    <section id="page3" class="grad-spicy">
+        <div class="emoji" style="top:10%; left:50%;">🍑</div>
+        <div class="emoji" style="bottom:15%; right:50%;">🍆</div>
+        <div class="content">
+            <h1>The Tease</h1>
+            <p>Your my life baby , many happy returns of the day and am really happy u were born.</p>
+            <a href="#page4" class="btn">Getting Warmer...</a>
+        </div>
+    </section>
+
+    <section id="page4" class="grad-spicy">
+        <div class="emoji" style="top:20%; right:45%;">🍑</div>
+        <div class="emoji" style="bottom:10%; left:55%;">🍆</div>
+        <div class="content">
+            <h1>Midnight Rules</h1>
+            <p>Your birthday wish is my command. tonight i shall take u to new heights of satisfaction.</p>
+            <a href="#page5" class="btn">Almost there...</a>
+        </div>
+    </section>
+
+    <section id="page5" class="grad-intense">
+        <div class="emoji" style="top:5%; right:77%;">🍆</div>
+        <div class="emoji" style="bottom:5%; left:66%;">🍑</div>
+        <div class="content">
+            <h1>Unwrapped</h1>
+            <p>I don't plan on letting you keep those clothes on for more than five seconds once u go up.</p>
+            <a href="#page6" class="btn">The Truth</a>
+        </div>
+    </section>
+
+    <section id="page6" class="grad-intense">
+        <div class="emoji" style="top:10%; left:66%;">🍑</div>
+        <div class="emoji" style="top:10%; right:77%;">🍆</div>
+        <div class="emoji" style="bottom:10%; left:25%;">🍆</div>
+        <div class="emoji" style="bottom:10%; right:55%;">🍑</div>
+        <div class="content">
+            <h1>For You...</h1>
+            <p class="pulse-text">
+                "I wanna suck ur bo#bs and fuck ur ##### hard"
+            </p>
+            <p>Ready for a great night?</p>
+            <a href="#page1" class="btn" style="background: transparent; border: 2px solid white;">Back to Start</a>
+        </div>
+    </section>
+
+</body>
+</html>
